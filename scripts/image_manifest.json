@@ -1,0 +1,914 @@
+{
+  "Agfa Selectronic": {
+    "query": "Agfa Selectronic",
+    "publicPath": "/images/agfa-selectronic.jpg",
+    "source": "openverse",
+    "title": "Agfa Selectronic 3",
+    "sourceUrl": "https://live.staticflickr.com/208/501044689_d3c10ed522_b.jpg",
+    "score": 11
+  },
+  "Agfa Super Isolette": {
+    "query": "Agfa Super Isolette",
+    "publicPath": "/images/agfa-super-isolette.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Agfa Super Isolette.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Agfa_Super_Isolette.jpg/960px-Agfa_Super_Isolette.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 17
+  },
+  "Berlebach wood tripod": {
+    "query": "Berlebach wood tripod",
+    "publicPath": "/images/berlebach-wood-tripod.jpg",
+    "source": "openverse",
+    "title": "File:Berlebach 402.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Berlebach_402.jpg",
+    "score": 7
+  },
+  "Bronica SQ film back": {
+    "query": "Bronica SQ film back",
+    "publicPath": "/images/bronica-sq-film-back.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Bronica SQ M3358.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Bronica_SQ_M3358.jpg/960px-Bronica_SQ_M3358.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 13
+  },
+  "Bronica SQ-Ai": {
+    "query": "Bronica SQ-Ai",
+    "publicPath": "/images/bronica-sq-ai.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Bronica SQ-Ai.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Bronica_SQ-Ai.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "score": 17
+  },
+  "Franka Solida camera": {
+    "query": "Franka Solida camera",
+    "publicPath": "/images/franka-solida-camera.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Franka Solida III.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Franka_Solida_III.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "score": 13
+  },
+  "Fujifilm GX680": {
+    "query": "Fujifilm GX680",
+    "publicPath": "/images/fujifilm-gx680.jpg",
+    "source": "openverse",
+    "title": "This guy is a beast! #fuji #fujifilm #GX680 #natcam",
+    "sourceUrl": "https://live.staticflickr.com/5500/9767950311_a470dbc39b.jpg",
+    "score": 11
+  },
+  "Fujifilm TCL-X100": {
+    "query": "Fujifilm TCL-X100",
+    "publicPath": "/images/fujifilm-tcl-x100.jpg",
+    "source": "openverse",
+    "title": "TCL-X100",
+    "sourceUrl": "https://live.staticflickr.com/1702/25121188890_691b564b01_b.jpg",
+    "score": 8
+  },
+  "Fujifilm WCL-X100": {
+    "query": "Fujifilm WCL-X100",
+    "publicPath": "/images/fujifilm-wcl-x100.jpg",
+    "source": "openverse",
+    "title": "with WCL-X100",
+    "sourceUrl": "https://live.staticflickr.com/7416/8753189667_4b0b618504_b.jpg",
+    "score": 8
+  },
+  "Fujifilm X-Pro3": {
+    "query": "Fujifilm X-Pro3",
+    "publicPath": "/images/fujifilm-x-pro3.jpg",
+    "source": "openverse",
+    "title": "FUJIFILM X-Pro3 & XF 33mm F/1.4 R LM WR",
+    "sourceUrl": "https://live.staticflickr.com/65535/51728164467_c21e58284d_b.jpg",
+    "score": 15
+  },
+  "Fujifilm X100V": {
+    "query": "Fujifilm X100V",
+    "publicPath": "/images/fujifilm-x100v.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Fujifilm X100V 9 feb 2020b.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Fujifilm_X100V_9_feb_2020b.jpg/960px-Fujifilm_X100V_9_feb_2020b.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 25
+  },
+  "Fujinon XF 50mm f2": {
+    "query": "Fujinon XF 50mm f2",
+    "publicPath": "/images/fujinon-xf-50mm-f2.jpg",
+    "source": "openverse",
+    "title": "XF 50mm F2 + MCEX-11 Extension Tube",
+    "sourceUrl": "https://live.staticflickr.com/65535/51380193720_4d7b11bdac_b.jpg",
+    "score": 12
+  },
+  "Fujinon XF 90mm f2": {
+    "query": "Fujinon XF 90mm f2",
+    "publicPath": "/images/fujinon-xf-90mm-f2.jpg",
+    "source": "openverse",
+    "title": "FUJIFILM X-T1_Fujinon XF 90mm f/2 R LM WR_Sakura",
+    "sourceUrl": "https://live.staticflickr.com/1507/26084677091_a1b7219540_b.jpg",
+    "score": 15
+  },
+  "Gitzo tripod": {
+    "query": "Gitzo tripod",
+    "publicPath": "/images/gitzo-tripod.jpg",
+    "source": "openverse",
+    "title": "My new Gitzo tripod!!",
+    "sourceUrl": "https://live.staticflickr.com/3030/2885960899_d77ef3c0d9_b.jpg",
+    "score": 11
+  },
+  "Gitzo vintage tripod": {
+    "query": "Gitzo vintage tripod",
+    "publicPath": "/images/gitzo-vintage-tripod.jpg",
+    "source": "openverse",
+    "title": "Gitzo flea market find",
+    "sourceUrl": "https://live.staticflickr.com/8294/7787607396_56c5dec069_b.jpg",
+    "score": 7
+  },
+  "Hasselblad 500 C/M": {
+    "query": "Hasselblad 500 C/M",
+    "publicPath": "/images/hasselblad-500-c-m.jpg",
+    "source": "openverse",
+    "title": "1970: HASSELBLAD 500 C/M. Victor Hasselblad AB, Göteborg, Suecia.",
+    "sourceUrl": "https://live.staticflickr.com/5294/5568923555_40d7d00424_b.jpg",
+    "score": 19
+  },
+  "Hasselblad 503CX": {
+    "query": "Hasselblad 503CX",
+    "publicPath": "/images/hasselblad-503cx.jpg",
+    "source": "openverse",
+    "title": "Hasselblad 503CX/60 Fuji Acros 100",
+    "sourceUrl": "https://live.staticflickr.com/7354/9876522116_febf1af7e1.jpg",
+    "score": 11
+  },
+  "Hasselblad A12 magazine": {
+    "query": "Hasselblad A12 magazine",
+    "publicPath": "/images/hasselblad-a12-magazine.jpg",
+    "source": "openverse",
+    "title": "Hasselblad A12 Back",
+    "sourceUrl": "https://live.staticflickr.com/1537/26408847635_af6fde6191_b.jpg",
+    "score": 11
+  },
+  "Hasselblad PME3": {
+    "query": "Hasselblad PME3",
+    "publicPath": "/images/hasselblad-pme3.jpg",
+    "source": "openverse",
+    "title": "Hasselblad 2000FC/M with PME3",
+    "sourceUrl": "https://live.staticflickr.com/7369/9311265889_6fcaafba33_b.jpg",
+    "score": 11
+  },
+  "Hasselblad Tele-Tessar 350mm": {
+    "query": "Hasselblad Tele-Tessar 350mm",
+    "publicPath": "/images/hasselblad-tele-tessar-350mm.jpg",
+    "source": "openverse",
+    "title": "Fuji S5 + Carl Zeiss Tele-Tessar 5,6/350mm",
+    "sourceUrl": "https://live.staticflickr.com/3289/3049450893_e1c03024f9_b.jpg",
+    "score": 15
+  },
+  "Kodak Retina 1a": {
+    "query": "Kodak Retina 1a",
+    "publicPath": "/images/kodak-retina-1a.jpg",
+    "source": "openverse",
+    "title": "KODAK RETINA 1A FOLDING CAMERA",
+    "sourceUrl": "https://live.staticflickr.com/5283/5343976157_17524b3796_b.jpg",
+    "score": 15
+  },
+  "Konica Hexar classic": {
+    "query": "Konica Hexar classic",
+    "publicPath": "/images/konica-hexar-classic.jpg",
+    "source": "openverse",
+    "title": "Konica Hexar (Silver)",
+    "sourceUrl": "https://live.staticflickr.com/46/134834914_dea8264dcd_b.jpg",
+    "score": 11
+  },
+  "Konica Hexar silver": {
+    "query": "Konica Hexar silver",
+    "publicPath": "/images/konica-hexar-silver.jpg",
+    "source": "openverse",
+    "title": "Konica Hexar Silver",
+    "sourceUrl": "https://live.staticflickr.com/3357/3482875782_508ff5e331_b.jpg",
+    "score": 15
+  },
+  "Leica 28mm viewfinder": {
+    "query": "Leica 28mm viewfinder",
+    "publicPath": "/images/leica-28mm-viewfinder.jpg",
+    "source": "openverse",
+    "title": "Leica CL with Biogon 28mm",
+    "sourceUrl": "https://live.staticflickr.com/1363/1214959209_f93ba89c21.jpg",
+    "score": 11
+  },
+  "Leica 35mm Summaron Summicron": {
+    "query": "Leica 35mm Summaron Summicron",
+    "publicPath": "/images/leica-35mm-summaron-summicron.jpg",
+    "source": "openverse",
+    "title": "Leica LTM (screw mount) lens collection",
+    "sourceUrl": "https://live.staticflickr.com/1309/1266504519_62d8f032ef_b.jpg",
+    "score": 7
+  },
+  "Leica Elmar 40mm": {
+    "query": "Leica Elmar 40mm",
+    "publicPath": "/images/leica-elmar-40mm.jpg",
+    "source": "openverse",
+    "title": "Leica CL with standard and tele lens",
+    "sourceUrl": "https://live.staticflickr.com/3203/2876586055_d520b86897_b.jpg",
+    "score": 7
+  },
+  "Leica M3": {
+    "query": "Leica M3",
+    "publicPath": "/images/leica-m3.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Leica M3 & Elmar 50mm f-2.8 (5503366906).jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Leica_M3_%26_Elmar_50mm_f-2.8_%285503366906%29.jpg/960px-Leica_M3_%26_Elmar_50mm_f-2.8_%285503366906%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 13
+  },
+  "Leica M3 leather case": {
+    "query": "Leica M3 leather case",
+    "publicPath": "/images/leica-m3-leather-case.jpg",
+    "source": "openverse",
+    "title": "Leica M3",
+    "sourceUrl": "https://live.staticflickr.com/4124/5001475370_28110eb4b3_b.jpg",
+    "score": 18
+  },
+  "Leica M6": {
+    "query": "Leica M6",
+    "publicPath": "/images/leica-m6.jpg",
+    "source": "openverse",
+    "title": "Leica M6 - Red Dot",
+    "sourceUrl": "https://live.staticflickr.com/2680/4312542622_f10de22415_b.jpg",
+    "score": 11
+  },
+  "Leica Meter MR": {
+    "query": "Leica Meter MR",
+    "publicPath": "/images/leica-meter-mr.jpg",
+    "source": "openverse",
+    "title": "Leica M3 Ds & 50DR & Leica MR Meter",
+    "sourceUrl": "https://live.staticflickr.com/8699/29100290216_e973115df3_b.jpg",
+    "score": 15
+  },
+  "Leica Summicron 90mm f2": {
+    "query": "Leica Summicron 90mm f2",
+    "publicPath": "/images/leica-summicron-90mm-f2.jpg",
+    "source": "openverse",
+    "title": "Lumix G1 with Summicron 90mm APO ASPH",
+    "sourceUrl": "https://live.staticflickr.com/3244/3131109266_0e63a720d2_b.jpg",
+    "score": 8
+  },
+  "Leica Telyt 250mm": {
+    "query": "Leica Telyt 250mm",
+    "publicPath": "/images/leica-telyt-250mm.jpg",
+    "source": "openverse",
+    "title": "C8616_Leica_250F4_E67",
+    "sourceUrl": "https://live.staticflickr.com/5126/5238259832_02f4c85cbb_b.jpg",
+    "score": 7
+  },
+  "Leica Visoflex III": {
+    "query": "Leica Visoflex III",
+    "publicPath": "/images/leica-visoflex-iii.jpg",
+    "source": "openverse",
+    "title": "Leica Visoflex III - assembled",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Leica_Visoflex_III_-_assembled.jpg",
+    "score": 15
+  },
+  "Fujifilm GS645S": {
+    "query": "Fujifilm GS645S",
+    "publicPath": "/images/fujifilm-gs645s.jpg",
+    "source": "openverse",
+    "title": "Fuji GS645S",
+    "sourceUrl": "https://live.staticflickr.com/5333/9675382521_a9f1e77561.jpg",
+    "score": 8
+  },
+  "Carena SX300 camera": {
+    "query": "Carena SX300 camera",
+    "publicPath": "/images/carena-sx300-camera.jpg",
+    "source": "openverse",
+    "title": "Minolta X-300 camera",
+    "sourceUrl": "https://live.staticflickr.com/5147/5642031415_10b30e14dc_m.jpg",
+    "score": 16
+  },
+  "Fujifilm GA645W": {
+    "query": "Fujifilm GA645W",
+    "publicPath": "/images/fujifilm-ga645w.jpg",
+    "source": "openverse",
+    "title": "Fujifilm GA645",
+    "sourceUrl": "https://live.staticflickr.com/7330/13847087704_da12df4434_b.jpg",
+    "score": 12
+  },
+  "Fujinon XF 55-200mm": {
+    "query": "Fujinon XF 55-200mm",
+    "publicPath": "/images/fujinon-xf-55-200mm.jpg",
+    "source": "openverse",
+    "title": "Fujifilm X-A1 & Fujinon Super EBC XF 55-200mm f3.5-4.8 R LM OIS test shot",
+    "sourceUrl": "https://live.staticflickr.com/2877/12475190123_517433b483_b.jpg",
+    "score": 8
+  },
+  "Fujifilm X100T battery charger": {
+    "query": "Fujifilm X100T battery charger",
+    "publicPath": "/images/fujifilm-x100t-battery-charger.jpg",
+    "source": "openverse",
+    "title": "Cheap Ebay Lithium Ion Camera Battery Charger Teardown",
+    "sourceUrl": "https://live.staticflickr.com/8181/8042008433_5d2faab563_b.jpg",
+    "score": 12
+  },
+  "Fujinon XF 14mm f2.8": {
+    "query": "Fujinon XF 14mm f2.8",
+    "publicPath": "/images/fujinon-xf-14mm-f2-8.jpg",
+    "source": "openverse",
+    "title": "Got my Fujinon XF 14mm f/2.8 R today",
+    "sourceUrl": "https://live.staticflickr.com/8094/8533370559_1fcac051cb_b.jpg",
+    "score": 16
+  },
+  "Isco Isconar 45mm": {
+    "query": "Isco Isconar 45mm",
+    "publicPath": "/images/isco-isconar-45mm.jpg",
+    "source": "openverse",
+    "title": "Isco-Göttingen Isconar 100/4.5",
+    "sourceUrl": "https://live.staticflickr.com/5482/9069478816_9eb01ee0de_b.jpg",
+    "score": 8
+  },
+  "Hasselblad Tele-Tessar 500mm": {
+    "query": "Hasselblad Tele-Tessar 500mm",
+    "publicPath": "/images/hasselblad-tele-tessar-500mm.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Fujifilm FinePix S5 Pro with Carl Zeiss Tele-Tessar 350mm f5.6 lens (mounted on camera with an adapter).jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Fujifilm_FinePix_S5_Pro_with_Carl_Zeiss_Tele-Tessar_350mm_f5.6_lens_%28mounted_on_camera_with_an_adapter%29.jpg/960px-Fujifilm_FinePix_S5_Pro_with_Carl_Zeiss_Tele-Tessar_350mm_f5.6_lens_%28mounted_on_camera_with_an_adapter%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 23
+  },
+  "Konica Hexar black": {
+    "query": "Konica Hexar black",
+    "publicPath": "/images/konica-hexar-black.jpg",
+    "source": "openverse",
+    "title": "Konica Hexar AF (24)",
+    "sourceUrl": "https://live.staticflickr.com/8250/8541151364_16f0c9c7b4_b.jpg",
+    "score": 16
+  },
+  "Leica Elmar 50mm f2.8": {
+    "query": "Leica Elmar 50mm f2.8",
+    "publicPath": "/images/leica-elmar-50mm-f2-8.jpg",
+    "source": "openverse",
+    "title": "Leica M3, Elmar-M 50mm f3.5",
+    "sourceUrl": "https://live.staticflickr.com/3196/3117290852_ca199e8ce1_b.jpg",
+    "score": 16
+  },
+  "Leica lens hood": {
+    "query": "Leica lens hood",
+    "publicPath": "/images/leica-lens-hood.jpg",
+    "source": "openverse",
+    "title": "Leica Summicron-C 40mm f2.0 on Lumix GX1",
+    "sourceUrl": "https://live.staticflickr.com/7168/6598725023_004c9acc27_b.jpg",
+    "score": 8
+  },
+  "Leica teleconverter": {
+    "query": "Leica teleconverter",
+    "publicPath": "/images/leica-teleconverter.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Leica-doubleur-p1020785.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Leica-doubleur-p1020785.jpg/960px-Leica-doubleur-p1020785.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 11
+  },
+  "Leica Elmarit-M 135mm f2.8": {
+    "query": "Leica Elmarit-M 135mm f2.8",
+    "publicPath": "/images/leica-elmarit-m-135mm-f2-8.jpg",
+    "source": "openverse",
+    "title": "Leica-Elmarit-135mm-p1020807",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Leica-Elmarit-135mm-p1020807.jpg",
+    "score": 16
+  },
+  "Leica lens adapter converter": {
+    "query": "Leica lens adapter converter",
+    "publicPath": "/images/leica-lens-adapter-converter.jpg",
+    "source": "openverse",
+    "title": "Voigtlander BESSA R2M + Canon FL 19mm 1:3.5 + FD-Leica M Adapter",
+    "sourceUrl": "https://live.staticflickr.com/7315/10535314676_f8e22ca063_b.jpg",
+    "score": 16
+  },
+  "Linhof tripod": {
+    "query": "Linhof tripod",
+    "publicPath": "/images/linhof-tripod.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Stativkopf Linhof Panoramakopf asb IMG 1214.JPG",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Stativkopf_Linhof_Panoramakopf_asb_IMG_1214.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "score": 11
+  },
+  "Leica Tele-Elmar 135mm f4": {
+    "query": "Leica Tele-Elmar 135mm f4",
+    "publicPath": "/images/leica-tele-elmar-135mm-f4.jpg",
+    "source": "openverse",
+    "title": "Leica CL with standard and tele lens",
+    "sourceUrl": "https://live.staticflickr.com/3203/2876586055_d520b86897_b.jpg",
+    "score": 12
+  },
+  "Linhof tripod ball head": {
+    "query": "Linhof tripod ball head",
+    "publicPath": "/images/linhof-tripod-ball-head.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Stativkopf Linhof Panoramakopf asb IMG 1214.JPG",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Stativkopf_Linhof_Panoramakopf_asb_IMG_1214.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "score": 11
+  },
+  "Mamiya 645 camera": {
+    "query": "Mamiya 645 camera",
+    "publicPath": "/images/mamiya-645-camera.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Mamiya 645 - back.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Mamiya_645_-_back.jpg/960px-Mamiya_645_-_back.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 15
+  },
+  "Linhof tripod pan head": {
+    "query": "Linhof tripod pan head",
+    "publicPath": "/images/linhof-tripod-pan-head.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Stativkopf Linhof Panoramakopf asb IMG 1214.JPG",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Stativkopf_Linhof_Panoramakopf_asb_IMG_1214.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "score": 11
+  },
+  "Leitz Elmar 65mm f3.5": {
+    "query": "Leitz Elmar 65mm f3.5",
+    "publicPath": "/images/leitz-elmar-65mm-f3-5.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Elmar leitz 3.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Elmar_leitz_3.jpg/960px-Elmar_leitz_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 20
+  },
+  "Leitz Telyt 200mm f4": {
+    "query": "Leitz Telyt 200mm f4",
+    "publicPath": "/images/leitz-telyt-200mm-f4.jpg",
+    "source": "openverse",
+    "title": "Leica Telyt 200mm f/4 + Extender-R 2X*2",
+    "sourceUrl": "https://live.staticflickr.com/2829/10086170825_60d94a3a26_b.jpg",
+    "score": 12
+  },
+  "Mamiya C330 135mm lens": {
+    "query": "Mamiya C330 135mm lens",
+    "publicPath": "/images/mamiya-c330-135mm-lens.jpg",
+    "source": "openverse",
+    "title": "Mamiya c330",
+    "sourceUrl": "https://live.staticflickr.com/7018/6795654869_6d22fdae2b_b.jpg",
+    "score": 12
+  },
+  "Mamiya C330 80mm lens": {
+    "query": "Mamiya C330 80mm lens",
+    "publicPath": "/images/mamiya-c330-80mm-lens.jpg",
+    "source": "openverse",
+    "title": "Mamiya C330",
+    "sourceUrl": "https://live.staticflickr.com/2214/2418795641_923b7e16e9_b.jpg",
+    "score": 12
+  },
+  "Mamiya C330 TLR": {
+    "query": "Mamiya C330 TLR",
+    "publicPath": "/images/mamiya-c330-tlr.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Mamiya C330 TLR camera with 80mm F2.8 interchangable lens.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mamiya_C330_TLR_camera_with_80mm_F2.8_interchangable_lens.jpg/960px-Mamiya_C330_TLR_camera_with_80mm_F2.8_interchangable_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 19
+  },
+  "Mamiya C330 250mm lens": {
+    "query": "Mamiya C330 250mm lens",
+    "publicPath": "/images/mamiya-c330-250mm-lens.jpg",
+    "source": "openverse",
+    "title": "Mamiya Sekor 250mm f5",
+    "sourceUrl": "https://live.staticflickr.com/5771/21986157253_44c876e11c_b.jpg",
+    "score": 16
+  },
+  "Mamiya C330 camera": {
+    "query": "Mamiya C330 camera",
+    "publicPath": "/images/mamiya-c330-camera.jpg",
+    "source": "openverse",
+    "title": "Mamiya C330",
+    "sourceUrl": "https://live.staticflickr.com/3736/10390043203_b549248c07_b.jpg",
+    "score": 12
+  },
+  "Mamiya C330 180mm lens": {
+    "query": "Mamiya C330 180mm lens",
+    "publicPath": "/images/mamiya-c330-180mm-lens.jpg",
+    "source": "openverse",
+    "title": "Mamiya C330",
+    "sourceUrl": "https://live.staticflickr.com/3736/10390043203_b549248c07_b.jpg",
+    "score": 12
+  },
+  "Mamiya C330 box": {
+    "query": "Mamiya C330 box",
+    "publicPath": "/images/mamiya-c330-box.jpg",
+    "source": "openverse",
+    "title": "Mamiya C330",
+    "sourceUrl": "https://live.staticflickr.com/3736/10390043203_b549248c07_b.jpg",
+    "score": 12
+  },
+  "Mamiya C330 55mm lens": {
+    "query": "Mamiya C330 55mm lens",
+    "publicPath": "/images/mamiya-c330-55mm-lens.jpg",
+    "source": "openverse",
+    "title": "Auto Mamiya / Sekor 55mm F1.8",
+    "sourceUrl": "https://live.staticflickr.com/7201/6934180009_7f4452c2c0_b.jpg",
+    "score": 16
+  },
+  "Minolta AF 500mm f8 Reflex": {
+    "query": "Minolta AF 500mm f8 Reflex",
+    "publicPath": "/images/minolta-af-500mm-f8-reflex.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Minolta-500mm-Reflex-01.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Minolta-500mm-Reflex-01.jpg/960px-Minolta-500mm-Reflex-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 19
+  },
+  "Minolta Dynax 600si": {
+    "query": "Minolta Dynax 600si",
+    "publicPath": "/images/minolta-dynax-600si.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Minolta Dynax 600si Classic.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Minolta_Dynax_600si_Classic.jpg/960px-Minolta_Dynax_600si_Classic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 19
+  },
+  "Minolta AF extension tube": {
+    "query": "Minolta AF extension tube",
+    "publicPath": "/images/minolta-af-extension-tube.jpg",
+    "source": "openverse",
+    "title": "Canon Minolta cameras lentes accessorios pinças",
+    "sourceUrl": "https://live.staticflickr.com/3132/2616790550_d08b7f8577_b.jpg",
+    "score": 8
+  },
+  "Minolta AF 20mm f2.8": {
+    "query": "Minolta AF 20mm f2.8",
+    "publicPath": "/images/minolta-af-20mm-f2-8.jpg",
+    "source": "openverse",
+    "title": "Minolta AF 20mm f2.8",
+    "sourceUrl": "https://live.staticflickr.com/7855/46681127045_18c92198ef_b.jpg",
+    "score": 24
+  },
+  "Minolta Dynax 600si 100mm macro": {
+    "query": "Minolta Dynax 600si 100mm macro",
+    "publicPath": "/images/minolta-dynax-600si-100mm-macro.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Minolta Dynax 600si Classic.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Minolta_Dynax_600si_Classic.jpg/960px-Minolta_Dynax_600si_Classic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 19
+  },
+  "Minolta Dynax 7": {
+    "query": "Minolta Dynax 7",
+    "publicPath": "/images/minolta-dynax-7.jpg",
+    "source": "openverse",
+    "title": "Minolta Dynax 7",
+    "sourceUrl": "https://live.staticflickr.com/2744/4201010136_be5c8233de_b.jpg",
+    "score": 16
+  },
+  "Minolta VC-9": {
+    "query": "Minolta VC-9",
+    "publicPath": "/images/minolta-vc-9.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Funktionshandgriff Minolta VC-9 Batteriefach asb Minolta Dynax 9.jpg",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Funktionshandgriff_Minolta_VC-9_Batteriefach_asb_Minolta_Dynax_9.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "score": 19
+  },
+  "Minolta VC-7 grip": {
+    "query": "Minolta VC-7 grip",
+    "publicPath": "/images/minolta-vc-7-grip.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Appareil photo Dynax 800si Minolta (1) 0329.JPG",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Appareil_photo_Dynax_800si_Minolta_%281%29_0329.JPG/960px-Appareil_photo_Dynax_800si_Minolta_%281%29_0329.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 11
+  },
+  "Mamiya C330 grip holder": {
+    "query": "Mamiya C330 grip holder",
+    "publicPath": "/images/mamiya-c330-grip-holder.jpg",
+    "source": "openverse",
+    "title": "Mamiya 645 Pro",
+    "sourceUrl": "https://live.staticflickr.com/5167/5325711797_150703f39d_b.jpg",
+    "score": 8
+  },
+  "Minolta Dynax 9": {
+    "query": "Minolta Dynax 9",
+    "publicPath": "/images/minolta-dynax-9.jpg",
+    "source": "openverse",
+    "title": "Minolta Dynax 9 (Maxxum 9)",
+    "sourceUrl": "https://live.staticflickr.com/2261/2463050517_aa2aba6d87.jpg",
+    "score": 16
+  },
+  "Minolta VC-600 grip": {
+    "query": "Minolta VC-600 grip",
+    "publicPath": "/images/minolta-vc-600-grip.jpg",
+    "source": "openverse",
+    "title": "Minolta Maxxum 600si",
+    "sourceUrl": "https://live.staticflickr.com/93/271906451_47f925bb36_b.jpg",
+    "score": 10
+  },
+  "Minolta XD7": {
+    "query": "Minolta XD7",
+    "publicPath": "/images/minolta-xd7.jpg",
+    "source": "openverse",
+    "title": "Minolta XD7 camera",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Minolta_XD7_camera.jpg",
+    "score": 16
+  },
+  "Minolta X-700": {
+    "query": "Minolta X-700",
+    "publicPath": "/images/minolta-x-700.jpg",
+    "source": "openverse",
+    "title": "Minolta X-700",
+    "sourceUrl": "https://live.staticflickr.com/83/271915288_bc99a9380e_b.jpg",
+    "score": 16
+  },
+  "Minolta XG-1": {
+    "query": "Minolta XG-1",
+    "publicPath": "/images/minolta-xg-1.jpg",
+    "source": "openverse",
+    "title": "Minolta XG-1",
+    "sourceUrl": "https://live.staticflickr.com/3833/13507255653_1db352e795_b.jpg",
+    "score": 16
+  },
+  "Plaubel Makina": {
+    "query": "Plaubel Makina",
+    "publicPath": "/images/plaubel-makina.jpg",
+    "source": "openverse",
+    "title": "Plaubel Makina 67",
+    "sourceUrl": "https://live.staticflickr.com/5462/9625587111_b128057d16_b.jpg",
+    "score": 12
+  },
+  "Novoflex 500mm f5.6": {
+    "query": "Novoflex 500mm f5.6",
+    "publicPath": "/images/novoflex-500mm-f5-6.jpg",
+    "source": "openverse",
+    "title": "novoflex-noflexar-105-35-asahi-bellows_MG_6932",
+    "sourceUrl": "https://live.staticflickr.com/4083/5044093229_df42554241_b.jpg",
+    "score": 12
+  },
+  "Minolta XD7 camera": {
+    "query": "Minolta XD7 camera",
+    "publicPath": "/images/minolta-xd7-camera.jpg",
+    "source": "openverse",
+    "title": "Minolta XD7 camera",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Minolta_XD7_camera.jpg",
+    "score": 12
+  },
+  "Rollei SL66 Distagon 50mm": {
+    "query": "Rollei SL66 Distagon 50mm",
+    "publicPath": "/images/rollei-sl66-distagon-50mm.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Carl Zeiss Distagon 4,0 50 mm für Rollei SL 66 04.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Carl_Zeiss_Distagon_4%2C0_50_mm_f%C3%BCr_Rollei_SL_66_04.jpg/960px-Carl_Zeiss_Distagon_4%2C0_50_mm_f%C3%BCr_Rollei_SL_66_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 15
+  },
+  "Plaubel 69W Proshift": {
+    "query": "Plaubel 69W Proshift",
+    "publicPath": "/images/plaubel-69w-proshift.jpg",
+    "source": "openverse",
+    "title": "Plaubel Makina 67",
+    "sourceUrl": "https://live.staticflickr.com/5462/9625587111_b128057d16_b.jpg",
+    "score": 12
+  },
+  "Rollei SL66 Planar 80mm": {
+    "query": "Rollei SL66 Planar 80mm",
+    "publicPath": "/images/rollei-sl66-planar-80mm.jpg",
+    "source": "openverse",
+    "title": "Rollei Rolleiflex 6008 Professional & Carl Zeiss Planar 80mm f/2,8 PQ HFT",
+    "sourceUrl": "https://live.staticflickr.com/4105/5059732460_2f414123c2_b.jpg",
+    "score": 16
+  },
+  "Rollei E27C flash": {
+    "query": "Rollei E27C flash",
+    "publicPath": "/images/rollei-e27c-flash.jpg",
+    "source": "openverse",
+    "title": "Rollei Flash to go with the 35S",
+    "sourceUrl": "https://live.staticflickr.com/3365/3247357478_a38bb3500d_b.jpg",
+    "score": 12
+  },
+  "Rollei SL66 Sonnar 250mm": {
+    "query": "Rollei SL66 Sonnar 250mm",
+    "publicPath": "/images/rollei-sl66-sonnar-250mm.jpg",
+    "source": "openverse",
+    "title": "Hasselblad 2000FC/M with P-Sonnar 250mm f4",
+    "sourceUrl": "https://live.staticflickr.com/8507/8540077069_4fdfeb96bb_b.jpg",
+    "score": 12
+  },
+  "Rollei SL66 box": {
+    "query": "Rollei SL66 box",
+    "publicPath": "/images/rollei-sl66-box.jpg",
+    "source": "openverse",
+    "title": "Rollei SL66 - Flickr - Mario Bertocchi",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rollei_SL66_-_Flickr_-_Mario_Bertocchi.jpg",
+    "score": 8
+  },
+  "Rollei SL66 bellows": {
+    "query": "Rollei SL66 bellows",
+    "publicPath": "/images/rollei-sl66-bellows.jpg",
+    "source": "openverse",
+    "title": "Rollei SL66 - Flickr - Mario Bertocchi",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rollei_SL66_-_Flickr_-_Mario_Bertocchi.jpg",
+    "score": 8
+  },
+  "Rollei SL66 film back magazine": {
+    "query": "Rollei SL66 film back magazine",
+    "publicPath": "/images/rollei-sl66-film-back-magazine.jpg",
+    "source": "openverse",
+    "title": "Rollei SL66 - Flickr - Mario Bertocchi",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rollei_SL66_-_Flickr_-_Mario_Bertocchi.jpg",
+    "score": 8
+  },
+  "Rollei SL66 film magazine": {
+    "query": "Rollei SL66 film magazine",
+    "publicPath": "/images/rollei-sl66-film-magazine.jpg",
+    "source": "openverse",
+    "title": "Rollei SL66 - Flickr - Mario Bertocchi",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Rollei_SL66_-_Flickr_-_Mario_Bertocchi.jpg",
+    "score": 8
+  },
+  "Rollei SL66 metered finder": {
+    "query": "Rollei SL66 metered finder",
+    "publicPath": "/images/rollei-sl66-metered-finder.jpg",
+    "source": "openverse",
+    "title": "Rollei Rolleiflex 6008 Professional & Carl Zeiss Planar 80mm f/2,8 PQ HFT",
+    "sourceUrl": "https://live.staticflickr.com/4105/5059732460_2f414123c2_b.jpg",
+    "score": 8
+  },
+  "Rollei SL66 leather case": {
+    "query": "Rollei SL66 leather case",
+    "publicPath": "/images/rollei-sl66-leather-case.jpg",
+    "source": "openverse",
+    "title": "Sad old Rolleiflex SL66 kit",
+    "sourceUrl": "https://live.staticflickr.com/4142/4804826214_20af1416d6_b.jpg",
+    "score": 10
+  },
+  "Rollei SL66 prism finder": {
+    "query": "Rollei SL66 prism finder",
+    "publicPath": "/images/rollei-sl66-prism-finder.jpg",
+    "source": "openverse",
+    "title": "Rollei Rolleiflex 6008 Professional & Carl Zeiss Planar 80mm f/2,8 PQ HFT",
+    "sourceUrl": "https://live.staticflickr.com/4105/5059732460_2f414123c2_b.jpg",
+    "score": 8
+  },
+  "Rollei SL66 lens hood filter": {
+    "query": "Rollei SL66 lens hood filter",
+    "publicPath": "/images/rollei-sl66-lens-hood-filter.jpg",
+    "source": "openverse",
+    "title": "Rollei TLR collection",
+    "sourceUrl": "https://live.staticflickr.com/3866/14423488774_d91d4d7d9c_b.jpg",
+    "score": 8
+  },
+  "Rollei SL66 teleconverter": {
+    "query": "Rollei SL66 teleconverter",
+    "publicPath": "/images/rollei-sl66-teleconverter.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Rollei-Rolleiflex SL66.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Rollei-Rolleiflex_SL66.jpg/960px-Rollei-Rolleiflex_SL66.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 15
+  },
+  "Rolleiflex SL66": {
+    "query": "Rolleiflex SL66",
+    "publicPath": "/images/rolleiflex-sl66.jpg",
+    "source": "openverse",
+    "title": "Sad old Rolleiflex SL66 kit",
+    "sourceUrl": "https://live.staticflickr.com/4142/4804826214_20af1416d6_b.jpg",
+    "score": 12
+  },
+  "Rolleiflex SL66 SE": {
+    "query": "Rolleiflex SL66 SE",
+    "publicPath": "/images/rolleiflex-sl66-se.jpg",
+    "source": "openverse",
+    "title": "Sad old Rolleiflex SL66 kit",
+    "sourceUrl": "https://live.staticflickr.com/4142/4804826214_20af1416d6_b.jpg",
+    "score": 12
+  },
+  "Tele-Rolleiflex 135mm": {
+    "query": "Tele-Rolleiflex 135mm",
+    "publicPath": "/images/tele-rolleiflex-135mm.jpg",
+    "source": "openverse",
+    "title": "Rolleiflex Tele, Weitwinkel, Standard 2,8/F",
+    "sourceUrl": "https://live.staticflickr.com/65535/51079665991_f907ccd5fd_b.jpg",
+    "score": 12
+  },
+  "Zeiss Ikon 532/16": {
+    "query": "Zeiss Ikon 532/16",
+    "publicPath": "/images/zeiss-ikon-532-16.jpg",
+    "source": "openverse",
+    "title": "Zeiss Ikon Super Ikonta 532/16, 1939",
+    "sourceUrl": "https://live.staticflickr.com/6148/5952876595_4b898804a0_b.jpg",
+    "score": 20
+  },
+  "Rolleiwide Rolleiflex 55mm": {
+    "query": "Rolleiwide Rolleiflex 55mm",
+    "publicPath": "/images/rolleiwide-rolleiflex-55mm.jpg",
+    "source": "openverse",
+    "title": "My Rolleiflex 2.8C Planar",
+    "sourceUrl": "https://live.staticflickr.com/128/388063292_7779585529.jpg",
+    "score": 8
+  },
+  "Zeiss Ikon Contarex": {
+    "query": "Zeiss Ikon Contarex",
+    "publicPath": "/images/zeiss-ikon-contarex.jpg",
+    "source": "openverse",
+    "title": "Zeiss Ikon Contarex 1 (bullseye)",
+    "sourceUrl": "https://live.staticflickr.com/7067/14118573205_20ff5cfc5a_b.jpg",
+    "score": 16
+  },
+  "Zeiss Ikon Contina": {
+    "query": "Zeiss Ikon Contina",
+    "publicPath": "/images/zeiss-ikon-contina.jpg",
+    "source": "openverse",
+    "title": "Zeiss Ikon Contina IIa",
+    "sourceUrl": "https://live.staticflickr.com/231/464286796_0765f4e8b6_b.jpg",
+    "score": 16
+  },
+  "Zeiss Ikon Ikonta 521": {
+    "query": "Zeiss Ikon Ikonta 521",
+    "publicPath": "/images/zeiss-ikon-ikonta-521.jpg",
+    "source": "openverse",
+    "title": "Zeiss Ikon Ikonta 521/16",
+    "sourceUrl": "https://live.staticflickr.com/3139/2593077737_d06139aedd.jpg",
+    "score": 20
+  },
+  "Zeiss Ikon Super Ikonta 532/16": {
+    "query": "Zeiss Ikon Super Ikonta 532/16",
+    "publicPath": "/images/zeiss-ikon-super-ikonta-532-16.jpg",
+    "source": "openverse",
+    "title": "Zeiss Ikon Super Ikonta 532/16, 1939",
+    "sourceUrl": "https://live.staticflickr.com/6148/5952876595_4b898804a0_b.jpg",
+    "score": 28
+  },
+  "Zeiss Ikon Super Ikonta 534/16": {
+    "query": "Zeiss Ikon Super Ikonta 534/16",
+    "publicPath": "/images/zeiss-ikon-super-ikonta-534-16.jpg",
+    "source": "openverse",
+    "title": "<div class='fn'> apparecchio fotografico tascabile, a soffietto estraibile, esposimetro interno, pellicola 120 - Zeiss Ikon Super Ikonta IV (534/16).</div>",
+    "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/3/34/Apparecchio_fotografico_tascabile%2C_a_soffietto_estraibile%2C_esposimetro_interno%2C_pellicola_120_-_Museo_scienza_tecnologia_Milano_08891_01.jpg",
+    "score": 28
+  },
+  "vintage camera flash accessories": {
+    "query": "vintage camera flash accessories",
+    "publicPath": "/images/vintage-camera-flash-accessories.jpg",
+    "source": "openverse",
+    "title": "AGFA cameras and accessories 1954",
+    "sourceUrl": "https://live.staticflickr.com/5596/14933852152_7685a41cfb_b.jpg",
+    "score": 8
+  },
+  "vintage camera documents": {
+    "query": "vintage camera documents",
+    "publicPath": "/images/vintage-camera-documents.jpg",
+    "source": "openverse",
+    "title": "Cover: Kodak Lens Manual 1942",
+    "sourceUrl": "https://live.staticflickr.com/3619/5797768487_ac35de64cb_b.jpg",
+    "score": 8
+  },
+  "vintage binder documents": {
+    "query": "vintage binder documents",
+    "publicPath": "/images/vintage-binder-documents.jpg",
+    "source": "openverse",
+    "title": "Cover: Kodak Lens Manual 1942",
+    "sourceUrl": "https://live.staticflickr.com/3619/5797768487_ac35de64cb_b.jpg",
+    "score": 8
+  },
+  "vintage camera manual": {
+    "query": "vintage camera manual",
+    "publicPath": "/images/vintage-camera-manual.jpg",
+    "source": "openverse",
+    "title": "Cover: Kodak Lens Manual 1942",
+    "sourceUrl": "https://live.staticflickr.com/3619/5797768487_ac35de64cb_b.jpg",
+    "score": 8
+  },
+  "camera lens filters": {
+    "query": "camera lens filters",
+    "publicPath": "/images/camera-lens-filters.jpg",
+    "source": "openverse",
+    "title": "mono camera filters",
+    "sourceUrl": "https://live.staticflickr.com/5018/5458629578_8e5e46dfd4_b.jpg",
+    "score": 8
+  },
+  "Mamiya 7 camera": {
+    "query": "Mamiya 7 camera",
+    "publicPath": "/images/mamiya-7-camera.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Mamiya 7camera.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mamiya_7camera.jpg/960px-Mamiya_7camera.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 25
+  },
+  "Hasselblad 2X teleconverter": {
+    "query": "Hasselblad 2X teleconverter",
+    "publicPath": "/images/hasselblad-2x-teleconverter.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Hasselblad 500c-m 50mm F4 CFi Carl Zeiss lens.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Hasselblad_500c-m_50mm_F4_CFi_Carl_Zeiss_lens.jpg/960px-Hasselblad_500c-m_50mm_F4_CFi_Carl_Zeiss_lens.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 25
+  },
+  "Rolleiflex 2.8F Planar 80mm": {
+    "query": "Rolleiflex 2.8F Planar 80mm",
+    "publicPath": "/images/rolleiflex-2-8f-planar-80mm.jpg",
+    "source": "wikimedia-commons",
+    "title": "File:Rolleiflex_mit_Zeiss_Tessar_Opton_Oberkochen_75mm_1-3,5_Franke_&_Heidecke_-_Foto_2019_Wolfgang_Pehlemann_DSC04837.jpg",
+    "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Rolleiflex_mit_Zeiss_Tessar_Opton_Oberkochen_75mm_1-3%2C5_Franke_%26_Heidecke_-_Foto_2019_Wolfgang_Pehlemann_DSC04837.jpg/960px-Rolleiflex_mit_Zeiss_Tessar_Opton_Oberkochen_75mm_1-3%2C5_Franke_%26_Heidecke_-_Foto_2019_Wolfgang_Pehlemann_DSC04837.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "score": 25
+  },
+  "Fujinon XF 70-300mm": {
+    "query": "Fujinon XF 70-300mm",
+    "publicPath": "/images/fujinon-xf-70-300mm.jpg",
+    "source": "openverse",
+    "title": "Fujifilm Fujinon XF 56mm f/1.2 R APD",
+    "sourceUrl": "https://live.staticflickr.com/7515/16331743211_8795e2101e_b.jpg",
+    "score": 18
+  },
+  "Fujifilm EF-20 flash": {
+    "query": "Fujifilm EF-20 flash",
+    "publicPath": "/images/fujifilm-ef-20-flash.jpg",
+    "source": "openverse",
+    "title": "Downsizing and simplifying my flash gear! check it out on my stories. #followme #reviewcoming #gearporn #godox #x1tf #tt350f #rr685f #manfrotto #fujifilm #flash #strobist #camerabag",
+    "sourceUrl": "https://live.staticflickr.com/4370/35655012773_7cc17e4efb_b.jpg",
+    "score": 18
+  },
+  "Minolta AF 200mm f2.8 APO": {
+    "query": "Minolta AF 200mm f2.8 APO",
+    "publicPath": "/images/minolta-af-200mm-f2-8-apo.jpg",
+    "source": "openverse",
+    "title": "α7 Digital & MINOLTA 200mm/F2.8×1.4",
+    "sourceUrl": "https://live.staticflickr.com/2887/33498214464_59ddc7f7fa_b.jpg",
+    "score": 18
+  }
+}
