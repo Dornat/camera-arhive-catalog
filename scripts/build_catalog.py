@@ -19,7 +19,6 @@ PLACEHOLDERS_DIR = ROOT_DIR / "public" / "images" / "placeholders"
 
 CATEGORY_PLACEHOLDERS = {
     "Camera": ("camera.svg", "Camera", "#1c1917", "#f59e0b"),
-    "Camera Kit": ("camera-kit.svg", "Camera Kit", "#1c1917", "#10b981"),
     "Lens": ("lens.svg", "Lens / Optic", "#292524", "#38bdf8"),
     "Viewfinder & Metering": ("finder.svg", "Finder / Meter", "#292524", "#a78bfa"),
     "Flash & Lighting": ("flash.svg", "Flash Unit", "#292524", "#facc15"),

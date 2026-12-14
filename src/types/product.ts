@@ -1,6 +1,5 @@
 export type ProductCategory =
   | "Camera"
-  | "Camera Kit"
   | "Lens"
   | "Viewfinder & Metering"
   | "Flash & Lighting"

@@ -12,7 +12,6 @@ interface FilterSidebarProps {
 
 const CATEGORY_ORDER: ProductCategory[] = [
   "Camera",
-  "Camera Kit",
   "Lens",
   "Viewfinder & Metering",
   "Flash & Lighting",

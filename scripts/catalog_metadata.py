@@ -10,7 +10,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-1-mamiya-7-pos-1": (
         "Mamiya 7 Body with Lens (OVP)",
         "Mamiya",
-        "Camera Kit",
+        "Camera",
         3200,
         4300,
         "European used market for Mamiya 7 body + standard lens kit (65mm or 80mm)",
@@ -20,7 +20,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-1-mamiya-7-pos-2": (
         "Mamiya C330 TLR Camera + Flash + Lens",
         "Mamiya",
-        "Camera Kit",
+        "Camera",
         320,
         550,
         "Mamiya C330 + 80mm lens kit plus vintage flash unit",
@@ -30,7 +30,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-1-mamiya-7-pos-3": (
         "Mamiya C330 TLR Camera + Lens",
         "Mamiya",
-        "Camera Kit",
+        "Camera",
         280,
         480,
         "Mamiya C330 body with standard Mamiya-Sekor lens",
@@ -91,7 +91,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-2-mamiya-645-pos-1": (
         "Mamiya 645 Medium Format Camera in Green Camera Bag (OVP)",
         "Mamiya",
-        "Camera Kit",
+        "Camera",
         450,
         750,
         "Mamiya 645 (1000s / Pro / Super) kit with bag and box",
@@ -253,7 +253,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-4a-minolta-pos-9": (
         "Minolta Dynax 600si + AF 100mm f/2.8 Macro Camera Kit",
         "Minolta",
-        "Camera Kit",
+        "Camera",
         220,
         360,
         "Dynax 600si body bundled with Minolta AF 100mm f/2.8 Macro lens",
@@ -263,7 +263,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-4a-minolta-pos-10": (
         "Minolta X-700 + 24mm f/2.8 Lens Camera Kit",
         "Minolta",
-        "Camera Kit",
+        "Camera",
         220,
         350,
         "Minolta X-700 SLR paired with MD 24mm f/2.8 wide-angle lens",
@@ -283,7 +283,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-4a-minolta-pos-12": (
         "Minolta XD7 + 90° Angle Finder + 24mm Lens Kit",
         "Minolta",
-        "Camera Kit",
+        "Camera",
         280,
         450,
         "Minolta XD7 body, optical 90° angle finder, and MD 24mm lens",
@@ -475,7 +475,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-5-rollei-sl66-pos-10": (
         "Rollei SL66 SE Body + Magazine + Planar 80mm f/2.8 + Finder",
         "Rollei",
-        "Camera Kit",
+        "Camera",
         1800,
         2800,
         "Rare metered Rolleiflex SL66 SE kit with Planar 80mm f/2.8",
@@ -546,7 +546,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-6-fuji-pos-1": (
         "Fujifilm GX680 Kit + 135mm, 65mm & 250mm Lenses (OVP)",
         "Fujifilm",
-        "Camera Kit",
+        "Camera",
         850,
         1400,
         "Studio 6x8 medium format Fujifilm GX680 with three EBC Fujinon lenses",
@@ -577,7 +577,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-7-r-z-b-plaubel-pos-1": (
         "Rollei SL66 Body with Magazine & Planar 80mm f/2.8",
         "Rollei",
-        "Camera Kit",
+        "Camera",
         950,
         1500,
         "Rolleiflex SL66 body + back + Zeiss Planar 80mm f/2.8 lens",
@@ -627,7 +627,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-7-r-z-b-plaubel-pos-6": (
         "Zenza Bronica SQ-Ai Body, Magazine & Zenzanon-PS 40mm (OVP)",
         "Zenza Bronica",
-        "Camera Kit",
+        "Camera",
         650,
         950,
         "Bronica SQ-Ai 6x6 SLR kit with wide Zenzanon-PS 40mm f/4 lens",
@@ -789,7 +789,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-9-leica-zenza-br-pos-1": (
         "Leica M6 with Elmarit-M 28mm f/2.8 Lens",
         "Leica",
-        "Camera Kit",
+        "Camera",
         3500,
         5200,
         "Leica M6 rangefinder paired with Leica Elmarit-M 28mm f/2.8",
@@ -1061,7 +1061,7 @@ ENRICHMENT: dict[str, tuple[str, str, str, int | None, int | None, str, str, str
     "karton-10-hasselblad-pos-8": (
         "Hasselblad 503CX + Mutar 2X Converter + 3x Flash Units",
         "Hasselblad",
-        "Camera Kit",
+        "Camera",
         1250,
         1850,
         "Hasselblad 503CX body bundled with Mutar 2X and three flashes",
